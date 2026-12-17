@@ -1,3 +1,7 @@
 hello
+ HEAD
 welcome from github
+
+welcome from local
+ b3b1a1f (committing 3rd line in fb1 branch)
 third
